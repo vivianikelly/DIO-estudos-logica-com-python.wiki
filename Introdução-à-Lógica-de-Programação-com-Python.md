@@ -15,6 +15,19 @@ Acesse o site oficial do Python (https://www.python.org/) e procure a seção de
 
 Na página de downloads, escolha a versão mais recente estável (por exemplo, Python 3.9.6). Não esqueça que deve corresponder ao seu sistema operacional(x64, x86). Se você estiver em um ambiente Windows, é só baixar o instalador executável para ele.
 
+
+# Sobre a Linguagem Phyton
+
+## Interpretador IDLE
+
+Há varias formas de utilizarmos na prática o python. Aqui, utilizei o IDLE para testes iniciais com a linguagem e o Pycharm. Para aprender um pouco sobre a IDE que vem junto a instalação padrão do Pyhton. Segue apenas um resuminho sobre:
+
+IDLE oferece uma interface gráfica simples que facilita a interação com o interpretador Python. Ele inclui recursos como um editor de texto com realce de sintaxe, suporte para execução interativa de código, histórico de comandos, visualização de resultados, depuração passo a passo, a capacidade de abrir múltiplos editores de código, autocompletar, exibição da árvore de análise sintática e suporte a extensões de terceiros. Uma das principais características do IDLE é a capacidade de executar código Python interativamente, o que significa que você pode digitar instruções e ver os resultados imediatamente.
+
+**Pycharm**
+
+O PyCharm é um ambiente de desenvolvimento integrado (IDE) altamente popular e amplamente utilizado para programação em Python. Ele é desenvolvido pela JetBrains e oferece uma série de recursos e ferramentas que visam facilitar o processo de desenvolvimento de software em Python.
+
 Clique no link de download para iniciar o download do instalador.
 
 Depois de concluído o download, execute o instalador.
